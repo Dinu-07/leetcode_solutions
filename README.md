@@ -20,6 +20,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Dinu-07/leetcode_solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/Dinu-07/leetcode_solutions/tree/master/0509-fibonacci-number) |
 | [1185-day-of-the-week](https://github.com/Dinu-07/leetcode_solutions/tree/master/1185-day-of-the-week) |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Dinu-07/leetcode_solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1360-number-of-days-between-two-dates](https://github.com/Dinu-07/leetcode_solutions/tree/master/1360-number-of-days-between-two-dates) |
 | [2119-a-number-after-a-double-reversal](https://github.com/Dinu-07/leetcode_solutions/tree/master/2119-a-number-after-a-double-reversal) |
 | [2396-strictly-palindromic-number](https://github.com/Dinu-07/leetcode_solutions/tree/master/2396-strictly-palindromic-number) |
