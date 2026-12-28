@@ -34,6 +34,7 @@
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Dinu-07/leetcode_solutions/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Dinu-07/leetcode_solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3783-mirror-distance-of-an-integer](https://github.com/Dinu-07/leetcode_solutions/tree/master/3783-mirror-distance-of-an-integer) |
+| [3894-traffic-signal-color](https://github.com/Dinu-07/leetcode_solutions/tree/master/3894-traffic-signal-color) |
 | [3945-digit-frequency-score](https://github.com/Dinu-07/leetcode_solutions/tree/master/3945-digit-frequency-score) |
 ## String
 |  |
@@ -59,6 +60,7 @@
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/Dinu-07/leetcode_solutions/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/Dinu-07/leetcode_solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Dinu-07/leetcode_solutions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
+| [3894-traffic-signal-color](https://github.com/Dinu-07/leetcode_solutions/tree/master/3894-traffic-signal-color) |
 | [3921-score-validator](https://github.com/Dinu-07/leetcode_solutions/tree/master/3921-score-validator) |
 ## Simulation
 |  |
@@ -72,6 +74,7 @@
 | [2161-partition-array-according-to-given-pivot](https://github.com/Dinu-07/leetcode_solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 | [3498-reverse-degree-of-a-string](https://github.com/Dinu-07/leetcode_solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3701-compute-alternating-sum](https://github.com/Dinu-07/leetcode_solutions/tree/master/3701-compute-alternating-sum) |
+| [3894-traffic-signal-color](https://github.com/Dinu-07/leetcode_solutions/tree/master/3894-traffic-signal-color) |
 | [3921-score-validator](https://github.com/Dinu-07/leetcode_solutions/tree/master/3921-score-validator) |
 ## Array
 |  |
