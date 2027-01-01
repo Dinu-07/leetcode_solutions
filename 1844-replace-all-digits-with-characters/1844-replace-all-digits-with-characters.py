@@ -8,7 +8,7 @@ class Solution(object):
         for i in s:
             if not ('a' <= i <= 'z'):
                 n = int(i)
-                next_ = chr((ord(result[-1]) - ord('a') + n) % 26 + ord('a'))
+                next_ = chr((ord(result[-1]) + n ))
                 result += next_
             else:
                 result += i
